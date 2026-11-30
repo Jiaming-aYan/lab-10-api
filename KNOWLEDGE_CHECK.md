@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+`book-analyzer-dev` answers the request. Chalice made it for the API routes, while `book-analyzer-dev-analyze_new_book` is the separate function that runs when a text file is uploaded to S3.
